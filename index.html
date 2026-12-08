@@ -32,20 +32,29 @@
 </script>
 </head>
 
-<body>
+<body class="home-de">
 
   <!-- Header mit Hero-Bereich -->
-  <header>
+  <header class="site-hero">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="bilder/wind-energy-poster.png" aria-hidden="true" data-hero-video>
+      <source src="video/wind-energy-hero.mp4" type="video/mp4">
+    </video>
+
     <div class="hero-container">
-        <div class="language-switcher">
-            <a href="index-en.html">
-              <img src="bilder/flag-en.jpg" alt="English" />
-            </a>
-          </div>
-      <img src="bilder/logo_transparent.png" alt="Logo Markus Consulting" class="logo">
-      <h1>Wasserstoff-Kompetenz für Ihr Unternehmen </h1>
-      <p>Pragmatisch, schnell und zukunftssicher – Wir finden Lösungen für Ihr Wasserstoffprojekt.</p>
-      <a href="#kontakt" class="cta-button">Jetzt Kontakt aufnehmen</a> <!-- Nur dieser Button -->
+      <div class="language-switcher">
+        <a href="index-en.html" aria-label="Zur englischen Version wechseln">
+          <img src="bilder/flag-en.jpg" alt="English">
+        </a>
+      </div>
+
+      <div class="hero-content">
+        <img src="bilder/logo_transparent.png" alt="KEI – Kampitsch Engineering International" class="logo">
+        <h1>Wasserstoff-Kompetenz für Ihr Unternehmen</h1>
+        <p>Pragmatisch, schnell und zukunftssicher – wir finden Lösungen für Ihr Wasserstoffprojekt.</p>
+        <a href="#kontakt" class="cta-button">Jetzt Kontakt aufnehmen</a>
+      </div>
+
+      <button class="hero-video-toggle" type="button" data-hero-video-toggle>Video pausieren</button>
     </div>
   </header>
 
@@ -65,7 +74,7 @@
       <li>Wasserstoffspeicher- und Betankungstechnologie (F&E)</li>
       <li>Konzeptentwicklung</li>
       <li>Fahrzeugintegration und Testprogramme</li>
-      <li>Technologiebewertung und Szenariobewertungen <br> 
+      <li>Technologiebewertung und Szenariobewertungen <br>
         (z.B. netzunabhängige Stromversorgung, Anwendungen mit geringer Signatur usw.)</li>
       <li>(Pre-)FEED- und EPCM-support </li>
       <li>Unterstützung bei Vergabepozessen und Aussschreibungen</li>
@@ -103,8 +112,8 @@
       <span class="highlight">Mein Fokus liegt dabei stets auf pragmatischen Lösungen, die technisch und wirtschaftlich überzeugen.</span>
     </p>
   </div>
-        <P> ***  Member of DIN/ISO TC197, CSA/ANSI HGV 4.1/4.9 & SAE AE-5CH ***</P>    
-  
+        <P> ***  Member of DIN/ISO TC197, CSA/ANSI HGV 4.1/4.9 & SAE AE-5CH ***</P>
+
 
       <div class="member-leiste">
         <img src="bilder/DIN_logo.png" alt="Logo 1">
@@ -117,7 +126,7 @@
      <section id="kontakt">
         <h2>Kontakt</h2>
         <p>Sie möchten ein Projekt besprechen oder unverbindlich anfragen?</p>
-        
+
         <!-- Adresse mit E-Mail-Link und zentriertem Text -->
         <p style="text-align: center;">
         <address>
@@ -132,10 +141,10 @@
         <a href="https://www.linkedin.com/in/markus-kampitsch-78395813/" target="_blank" rel="noopener noreferrer">
           <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"
                style="width:30px; vertical-align:middle; margin-right:8px;">
-        
+
         </a>
       </section>
-      
+
 </main>
 
 
@@ -161,7 +170,7 @@
         <ul class="splide__list">
           <li class="splide__slide">
             <blockquote>
-              “Markus provided immense value across various project areas, from technical hydrogen refueling deliverables, to customer outreach and company strategy initiatives. 
+              “Markus provided immense value across various project areas, from technical hydrogen refueling deliverables, to customer outreach and company strategy initiatives.
               [...] We at Verne cannot recommend him enough. We look forward to working with him on more occasions”
               <footer>- David Jaramillo, CTO at Verne -</footer>
             </blockquote>
@@ -169,7 +178,7 @@
           <li class="splide__slide">
             <blockquote>
               “Herr Dr. Kampitsch hat unser Unternehmen für einen strategischen Investor zielsicher identifiziert und die Kontaktaufnahme vertraulich
-               eingeleitet. In der Folgezeit stand er aufgrund seiner hohen technischen Expertise und langjährigen Erfahrung 
+               eingeleitet. In der Folgezeit stand er aufgrund seiner hohen technischen Expertise und langjährigen Erfahrung
               stets als kompetenter Sparringspartner zur Verfügung und trug maßgeblich zum erfolgreichen Abschluss des Unternehmensverkaufs bei.”
               <footer>- Joachim Rödiger, ehem. Geschäfstführer STÖHR Armaturen -</footer>
             </blockquote>
@@ -179,24 +188,62 @@
       </div>
     </div>
   </div>
-  
-  
+
+
 
 
 </section>
 
-  
+
   <footer>
     <p>© 2025 Dr.-Ing. Markus Kampitsch – Alle Rechte vorbehalten</p>
-    <a href="impressum.html">Impressum</a> | 
+    <a href="impressum.html">Impressum</a> |
     <a href="datenschutz.html">Datenschutz</a>
     </p>
-  </footer> 
+  </footer>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const video = document.querySelector('[data-hero-video]');
+      const toggle = document.querySelector('[data-hero-video-toggle]');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      if (!video || !toggle) return;
+
+      function updateToggle() {
+        toggle.textContent = video.paused ? 'Video abspielen' : 'Video pausieren';
+        toggle.setAttribute('aria-label', video.paused ? 'Hintergrundvideo abspielen' : 'Hintergrundvideo pausieren');
+      }
+
+      function applyMotionPreference() {
+        if (reducedMotion.matches) {
+          video.pause();
+        } else {
+          video.play().catch(function () {});
+        }
+        updateToggle();
+      }
+
+      toggle.addEventListener('click', function () {
+        if (video.paused) {
+          video.play().then(updateToggle).catch(function () {});
+        } else {
+          video.pause();
+          updateToggle();
+        }
+      });
+
+      video.addEventListener('play', updateToggle);
+      video.addEventListener('pause', updateToggle);
+      reducedMotion.addEventListener('change', applyMotionPreference);
+      applyMotionPreference();
+    });
+  </script>
 
 
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" />
   <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
-  
+
   <script>
     document.addEventListener('DOMContentLoaded', function () {
       new Splide('#testimonial-carousel', {
@@ -209,7 +256,7 @@
       }).mount();
     });
   </script>
-  
+
   <div id="cookie-banner" style="
   position: fixed;
   bottom: 0;

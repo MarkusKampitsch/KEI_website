@@ -3,46 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Markus Kampitsch – Hydrogen Technology Consultant | KEI GmbH</title>
+  <meta name="description" content="KEI supports hydrogen and e-fuels projects with opportunity assessment, partner development, feasibility, plant concepts and supplier proposal comparison.">
+  <title>Hydrogen &amp; e-Fuels Project Advisory | KEI GmbH</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style-en.css">
 
-  <!-- Google Analytics 4 – DSGVO-konform mit IP-Anonymisierung -->
+  <script>
+    function loadAnalytics() {
+      if (window.gaInitialized) return;
+      window.gaInitialized = true;
 
-<script>
+      const gtagScript = document.createElement('script');
+      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-S6K5V46G2E';
+      gtagScript.async = true;
+      document.head.appendChild(gtagScript);
 
-  function loadAnalytics() {
-    if (window.gaInitialized) return; // Mehrfachladen verhindern
-    window.gaInitialized = true;
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
 
-    const gtagScript = document.createElement('script');
-    gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-S6K5V46G2E';
-    gtagScript.async = true;
-    document.head.appendChild(gtagScript);
-
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-    window.gtag = gtag; // global verfügbar machen
-
-    gtag('js', new Date());
-    gtag('config', 'G-S6K5V46G2E', {
-      'anonymize_ip': true
-    });
-  }
-
-</script>
+      gtag('js', new Date());
+      gtag('config', 'G-S6K5V46G2E', {
+        'anonymize_ip': true
+      });
+    }
+  </script>
 
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "KEI GmbH",
-      "sameAs": [
-      "https://www.linkedin.com/in/markus-kampitsch-78395813/"
-    ],
-      "alternateName": "KEI – Clean Energy Consulting",
-      "url": ["https://www.kei-gmbh.de","https://www.kei-gmbh.com","https://www.kei-gmbh.eu"]
+      "name": "KEI – Kampitsch Engineering International GmbH",
+      "alternateName": "KEI GmbH",
+      "url": "https://www.kei-gmbh.de",
       "logo": "https://www.kei-gmbh.de/bilder/logo_transparent.png",
-      "description": ["Beratung und technische Entwicklung im Bereich Wasserstofflogistik und Betankungssysteme.", "Wasserstoff-Tankentwicklung", "Wasserstoffprojekt", "Wasserstoff Luftfahrt", "Wasserstoff eVTOL", "Wasserstofftransport","Wasserstoffspeicherung"]
+      "description": "Independent technical advisory for hydrogen and e-fuels projects.",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Böhmerwaldstr. 22",
@@ -54,236 +49,441 @@
         "@type": "ContactPoint",
         "telephone": "+49-178-6323693",
         "contactType": "customer service",
-        "areaServed": ["DE", "USA", "EU"
         "availableLanguage": ["de", "en"]
       },
-      "sameAs": [
-        "https://www.linkedin.com/company/kei-gmbh"
-      ],
       "founder": {
         "@type": "Person",
-        "name": "Markus Mustermann"
+        "name": "Dr.-Ing. Markus Kampitsch"
       },
-      "foundingDate": "2023",
-      "employee": {
-        "@type": "Person",
-        "name": "Markus Mustermann"
-      }
+      "foundingDate": "2019",
+      "sameAs": [
+        "https://www.linkedin.com/in/dr-markus-kampitsch-78395813/",
+        "https://www.linkedin.com/company/kei-gmbh"
+      ]
     }
-    </script>
-      
+  </script>
 </head>
-<body>
 
-  <!-- Header mit Hero-Bereich -->
-  <header>
+<body class="home-en">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-hero">
+    <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="bilder/wind-energy-poster.png" aria-hidden="true" data-hero-video>
+      <source src="video/wind-energy-hero.mp4" type="video/mp4">
+    </video>
+
     <div class="hero-container">
       <div class="language-switcher">
-        <a href="index.html">
-          <img src="bilder/flag-de.jpg" alt="German" />
+        <a href="index.html" aria-label="Switch to German">
+          <img src="bilder/flag-de.jpg" alt="German">
         </a>
       </div>
-      <img src="bilder/logo_transparent.png" alt="Logo Markus Consulting" class="logo">
-      <h1>Competence in Hydrogen</h1>
-      <p>Pragmatic, fast and future-proof - we find solutions for your Hydrogen project.</p>
-      <a href="#kontakt" class="cta-button">Contact me now</a> <!-- Nur dieser Button -->
-    </div>  
+
+      <div class="hero-grid">
+        <div class="hero-content">
+          <img src="bilder/logo_transparent.png" alt="KEI – Kampitsch Engineering International" class="logo">
+          <p class="hero-eyebrow">Hydrogen &amp; e-fuels project advisory</p>
+          <h1>From project idea to supplier selection</h1>
+          <p class="hero-intro">KEI helps green hydrogen and e-fuels project developers and technology providers assess project opportunities, develop technical partnerships, define plant concepts, and compare supplier proposals.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="cta-button">Discuss a project</a>
+            <a href="#services" class="hero-text-link">Explore services</a>
+          </div>
+        </div>
+      </div>
+
+      <button class="hero-video-toggle" type="button" data-hero-video-toggle>Pause video</button>
+    </div>
   </header>
 
-  <nav>
-    <a href="#leistungen">Services</a>
-    <a href="#ueber-mich">About me</a>
-    <a href="#kontakt">Contact me</a>
+  <nav class="primary-nav" aria-label="Primary navigation">
+    <a href="#services">Services</a>
+    <a href="#client-references">Client References</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
   </nav>
 
-  <main>
-    <section id="leistungen" class="section">
-      <div class="container" style="text-align: center;">
-      <h2>Services</h2>
-      <ul style="display: inline-block; text-align: left; list-style-type: disc; padding-left: 1.5rem;">
-      <li>Hydrogen Storage and Refueling Technology (R&D) </li>
-      <li>Concept Development</li>
-      <li>Vehicle Integration and Test Requirements</li>
-      <li>Technology Evaluation & Scenario Assessments <br> 
-        (e.g. Offgrid Power Supply, Low Signature Applications, etc.)</li>
-      <li>(Pre-)FEED-/EPCM-support </li>
-      <li>Support in Supplier Management, Procurement Processes and Tenders</li>
-      <li>Risk Analysis / HAZOP</li>
-      <li>Techno-Economic Assessments (TEA)</li>
-      <li>Technical Due Diligence (TDD)</li>
-      <li>Support for Public Funded Projects</li>
-      <li>H2 Training Courses</li>
-    </ul>
-  </div>
-    </section>
-
-    <section id="ueber-mich">
-      <h2>About me</h2>
-      <img src="bilder/profil.jpg" alt="Markus Kampitsch" class="profilbild">
-
-  <div class="ueber-mich-inhalt">
-    
-<p>
-  I'm pleased to welcome you to my website! My name is <strong>Markus Kampitsch</strong>. For over 15 years, I have held leadership positions in the field of <strong>hydrogen technology</strong> — with a particular focus on <strong>storage, refueling, and infrastructure solutions</strong>.
-</p>
-<p>
-  As a project manager at BMW and later as head of department at Great Wall Motor in China, I was responsible for <strong>tank system development</strong>, <strong>vehicle integration</strong>, <strong>H<sub>2</sub> refueling, facility safety & operations</strong>, <strong>hydrogen logistics</strong>, as well as the associated organizational measures.
-</p>
-<p>
-  Through my PhD research in engine simulation at the <strong>University of the Bundeswehr</strong> and my roles as developer and project manager for <strong>performance modeling and flow simulation of aerospace propulsion systems</strong> at Airbus and IABG, I also possess a solid foundation for evaluating <strong>hydrogen-based aviation fuel concepts</strong>.
-</p>
-<p>
-  Since founding KEI GmbH in 2019, I have been working as a consultant in the field of <strong>hydrogen technology</strong> and <strong>business development</strong>, supporting international SMEs, start-ups, and investors in the areas of <strong>technology assessment</strong> and <strong>development</strong>, <strong>technical due diligence</strong>, <strong>M&A</strong>, <strong>safety analyses</strong>, and the evaluation of <strong>innovative hybrid energy supply systems</strong> and related business models.
-</p>
-<p>
-  My current focus is on <strong>storage</strong>, <strong>transport</strong>, and <strong>refueling</strong> of <strong>compressed hydrogen</strong> as well as <strong>cryogenic compressed hydrogen (CcH<sub>2</sub>)</strong>.
-</p>
-<p>
-      <span class="highlight">My focus is always on pragmatic solutions that are both technically and economically sound.</span>
-</p>
-
-    </div>
-
-        <P> ***  Member of DIN/ISO TC197, CSA/ANSI HGV 4.1/4.9 & SAE AE-5CH ***</P>    
-      </section>
-  
-        <div class="member-leiste">
-          <img src="bilder/DIN_logo.png" alt="Logo 1">
-          <img src="bilder/ISO_logo.png" alt="Logo 2">
-          <img src="bilder/csa_logo.jpg" alt="Logo 3">
-          <img src="bilder/SAE_logo.png" alt="Logo 4">
+  <main id="main-content">
+    <section class="briefs-section" aria-labelledby="briefs-title">
+      <div class="section-inner">
+        <div class="section-heading section-heading-split">
+          <div>
+            <p class="section-kicker">Illustrative requests</p>
+            <h2 id="briefs-title">Example project briefs</h2>
+          </div>
+          <p>Typical questions at the point where technical choices begin to shape a partnership, project scope or procurement decision.</p>
         </div>
-      
-  
+
+        <div class="brief-carousel" data-brief-carousel role="region" aria-roledescription="carousel" aria-label="Example project briefs" tabindex="0">
+          <div class="brief-viewport" aria-live="polite">
+            <article class="brief-slide is-active" data-brief-slide role="group" aria-roledescription="slide" aria-label="1 of 4" aria-hidden="false">
+              <blockquote>“We have a promising site, a technology partner and a potential buyer. Which assumptions should we test before we commit to engineering?”</blockquote>
+            </article>
+            <article class="brief-slide" data-brief-slide role="group" aria-roledescription="slide" aria-label="2 of 4" aria-hidden="true">
+              <blockquote>“Both companies want to work together. Can you define what a joint integration study should answer and what each side would need to contribute?”</blockquote>
+            </article>
+            <article class="brief-slide" data-brief-slide role="group" aria-roledescription="slide" aria-label="3 of 4" aria-hidden="true">
+              <blockquote>“Each supplier has designed their own process package. Can you check whether the operating assumptions match and what we still need to specify?”</blockquote>
+            </article>
+            <article class="brief-slide" data-brief-slide role="group" aria-roledescription="slide" aria-label="4 of 4" aria-hidden="true">
+              <blockquote>“Two suppliers have quoted for the same process step, but their scopes differ. Can you show us what each proposal includes and what we would still need to procure?”</blockquote>
+            </article>
+          </div>
+
+          <div class="brief-controls">
+            <div class="brief-step-controls">
+              <button type="button" class="brief-control" data-brief-prev>Previous</button>
+              <span class="brief-counter" aria-live="off"><span data-brief-current>01</span> / 04</span>
+              <button type="button" class="brief-control" data-brief-next>Next</button>
+            </div>
+            <button type="button" class="brief-toggle" data-brief-toggle aria-pressed="false">
+              <span class="brief-toggle-icon" aria-hidden="true">▶</span>
+              <span data-brief-toggle-label>Play auto-advance</span>
+            </button>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="kontakt">
-        <h2>Contact me</h2>
-        <p>Would you like to discuss a project or make a non-binding inquiry?</p>
-        
-        <!-- Adresse mit E-Mail-Link und zentriertem Text -->
-        <p style="text-align: center;">
-        <address>
-          <strong> KEI - Kampitsch Engineering International GmbH </strong> <br>
-          Managing Director: Dr.-Ing. Markus Kampitsch <br>
-          Böhmerwaldstr. 22, 85630 Grasbrunn <br>
-          Phone: <a href="tel:+49178 6323693">+49 (0)178 6323693 </a><br>
-          Email: <a href="mailto:info@kei-gmbh.de">info@kei-gmbh.de</a>
-        </address>
-        </p>
-        <p>You can find me also on LinkedIn:</p>
-        <a href="https://www.linkedin.com/in/markus-kampitsch-78395813/" target="_blank" rel="noopener noreferrer">
-          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn"
-               style="width:30px; vertical-align:middle; margin-right:8px;">
-          
-        </a>
-      </section>
-      
-</main>
-<section class="kunden-section">
-  <h2 class="kunden-überschrift">Our partner companies</h2>
-  <div class="logo-leiste">
-    <img src="bilder/arta_logo.png" alt="Logo 1">
-    <img src="bilder/Cranfield_logo.png" alt="Logo 2">
-    <img src="bilder/Hydrogenious_Logo.png" alt="Logo 3">
-    <img src="bilder/reflex_logo.png" alt="Logo 4">
-    <img src="bilder/stoehr_logo.png" alt="Logo 5">
-    <img src="bilder/Temasek_no-logo.png" alt="Logo 6">
-    <img src="bilder/winkelmann_logo.png" alt="Logo 7">
-    <img src="bilder/Verne_logo.svg" alt="Logo 8">
-  </div>
+    <section id="services" class="services-section">
+      <div class="section-inner">
+        <div class="section-heading">
+          <p class="section-kicker">Services</p>
+          <h2>Defined contributions. Usable work products.</h2>
+          <p>KEI structures the technical and commercial questions that need an answer before a project, partnership or supplier decision can move forward.</p>
+        </div>
 
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Strategic Consulting</h3>
+            <p>Assess a project or business opportunity before committing further resources. KEI examines the technical and commercial assumptions, identifies potential deal-breakers and recommends what to verify next.</p>
+            <p class="service-output"><span>Typical output</span> Opportunity assessment with critical assumptions, deal-breakers and next verification steps.</p>
+          </article>
 
-  <div class="testimonial-wrapper">
-    <h3 class="kunden-überschrift">What clients say</h3>
-    <div id="testimonial-carousel" class="splide">
-      <div class="splide__track">
-        <ul class="splide__list">
-          <li class="splide__slide">
-            <blockquote>
-              “Markus provided immense value across various project areas, from technical hydrogen refueling deliverables, to customer outreach and company strategy initiatives. 
-              [...] We at Verne cannot recommend him enough. We look forward to working with him on more occasions”
-              <footer>- David Jaramillo, CTO at Verne -</footer>
-            </blockquote>
-          </li>
-          <li class="splide__slide">
-            <blockquote>
-              “Dr. Kampitsch unerringly identified our company for a strategic investor and initiated the contact confidentially. In the subsequent period, he was always available as a competent sparring partner due to his high level of technical expertise and many years of experience and contributed significantly to the successful completion of the company sale.”
-              <footer>- Joachim Rödiger, former Managing Director STÖHR Armaturen -</footer>
-            </blockquote>
-            </li>
-           Weitere Testimonials bei Bedarf -->
-        </ul>
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Business Development</h3>
+            <p>Define what a technology or delivery partner needs to contribute, assess potential candidates and turn mutual interest into a defined scope for a joint feasibility or integration study.</p>
+            <p class="service-output"><span>Typical output</span> Partner contribution profile and a proposed scope for a joint study.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Feasibility &amp; Economics</h3>
+            <p>Compare technical options against project requirements and operating conditions. Identify the main cost assumptions and the questions that need to be resolved before selecting an option.</p>
+            <p class="service-output"><span>Typical output</span> Option comparison with cost assumptions and an open-question register.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <h3>Plant Concepts &amp; Interfaces</h3>
+            <p>Outline the process blocks, operating assumptions and interfaces between packages. Define the requirements and open points for the next stage of engineering.</p>
+            <p class="service-output"><span>Typical output</span> Process-block and interface outline with requirements for the next engineering stage.</p>
+          </article>
+
+          <article class="service-card">
+            <span class="service-number">05</span>
+            <h3>Supplier Selection &amp; Award Support</h3>
+            <p>Compare technical proposals on a common basis, flag scope gaps and prepare clarification questions and a recommendation for supplier selection.</p>
+            <p class="service-output"><span>Typical output</span> Normalised proposal comparison, scope-gap list, clarifications and selection recommendation.</p>
+          </article>
+        </div>
+
+        <p class="advisory-note"><strong>Role clarity:</strong> KEI provides technical and commercial advisory input. Investment decisions, supplier awards, contracts and implementation remain the client’s responsibility.</p>
       </div>
-    </div>
-  </div>
+    </section>
 
-</section>
-  
-  <footer>
-    <p>© 2025 Dr.-Ing. Markus Kampitsch - All rights reserved</p>
-    <a href="imprint.html">Imprint</a> | 
-    <a href="privacy-policy.html">Privacy</a>
-  </footer> 
+    <section id="client-references" class="references-section">
+      <div class="section-inner">
+        <div class="section-heading references-heading">
+          <p class="section-kicker">Client References</p>
+          <h2>Trusted across technology, industry and investment</h2>
+        </div>
 
+        <div class="reference-logo-grid" aria-label="Confirmed client references">
+          <figure class="reference-logo-card">
+            <img src="bilder/arta_logo.png" alt="ARTA">
+            <figcaption>ARTA</figcaption>
+          </figure>
+          <figure class="reference-logo-card">
+            <img src="bilder/Cranfield_logo.png" alt="Cranfield University">
+            <figcaption>Cranfield University</figcaption>
+          </figure>
+          <figure class="reference-logo-card reference-logo-wide">
+            <img src="bilder/Hydrogenious_Logo.png" alt="Hydrogenious LOHC Technologies">
+            <figcaption>Hydrogenious LOHC Technologies</figcaption>
+          </figure>
+          <figure class="reference-logo-card">
+            <img src="bilder/reflex_logo.png" alt="reflex">
+            <figcaption>reflex</figcaption>
+          </figure>
+          <figure class="reference-logo-card">
+            <img src="bilder/stoehr_logo.png" alt="STÖHR Armaturen">
+            <figcaption>STÖHR Armaturen</figcaption>
+          </figure>
+          <figure class="reference-logo-card reference-logo-wide">
+            <img src="bilder/Temasek_logo.png" alt="Temasek">
+            <figcaption>Temasek</figcaption>
+          </figure>
+          <figure class="reference-logo-card reference-logo-wide">
+            <img src="bilder/winkelmann_group_logo.jpg" alt="Winkelmann Group">
+            <figcaption>Winkelmann Group</figcaption>
+          </figure>
+          <figure class="reference-logo-card">
+            <img src="bilder/Verne_logo.svg" alt="Verne">
+            <figcaption>Verne</figcaption>
+          </figure>
+        </div>
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css" />
-  <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js"></script>
-  
+        <div class="testimonial-heading">
+          <p class="section-kicker">What partners say</p>
+          <h3>Experience described in their own words</h3>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <p class="testimonial-service">Hydrogen refueling, outreach &amp; strategy</p>
+            <blockquote>“Markus provided immense value across various project areas, from technical hydrogen refueling deliverables, to customer outreach and company strategy initiatives. [...] We at Verne cannot recommend him enough. We look forward to working with him on more occasions”</blockquote>
+            <p class="testimonial-attribution"><strong>David Jaramillo</strong><span>CTO, Verne</span></p>
+          </article>
+
+          <article class="testimonial-card">
+            <p class="testimonial-service">Strategic investor identification &amp; transaction support</p>
+            <blockquote>“Dr. Kampitsch unerringly identified our company for a strategic investor and initiated the contact confidentially. In the subsequent period, he was always available as a competent sparring partner due to his high level of technical expertise and many years of experience and contributed significantly to the successful completion of the company sale.”</blockquote>
+            <p class="testimonial-attribution"><strong>Joachim Rödiger</strong><span>Former Managing Director, STÖHR Armaturen</span></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="section-inner about-layout">
+        <div class="portrait-frame">
+          <img src="bilder/profil.jpg" alt="Dr.-Ing. Markus Kampitsch" class="profilbild">
+        </div>
+        <div class="about-copy">
+          <p class="section-kicker">Your direct contact</p>
+          <h2>Dr.-Ing. Markus Kampitsch</h2>
+          <p>Dr. Markus Kampitsch is the founder and managing director of KEI. He works directly with project developers and technology providers to assess project options, clarify technical interfaces and define the scope of joint work.</p>
+          <p>His background combines automotive hydrogen systems development, test facility planning, procurement and commissioning (BMW, GWM), aerospace propulsion simulation and technology assessment (UniBW, EADS, IABG), business development (CycloTech), as well as technical due diligence for investors and safety reviews.</p>
+          <p class="standards-note">Member of DIN/ISO TC 197, CSA/ANSI HGV 4.1/4.9 and SAE AE-5CH</p>
+        </div>
+      </div>
+
+      <div class="member-leiste" aria-label="Standards organisations">
+        <img src="bilder/DIN_logo.png" alt="DIN">
+        <img src="bilder/ISO_logo.png" alt="ISO">
+        <img src="bilder/csa_logo.jpg" alt="CSA Group">
+        <img src="bilder/SAE_logo.png" alt="SAE International">
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="section-inner contact-layout">
+        <div>
+          <p class="section-kicker">Start with the decision in front of you</p>
+          <h2>Discuss a project</h2>
+          <p>Describe the opportunity, the partners involved and the next decision you need to prepare. You will speak directly with Dr.-Ing. Markus Kampitsch.</p>
+          <a class="cta-button" href="mailto:info@kei-gmbh.de">Email KEI</a>
+        </div>
+
+        <address class="contact-card">
+          <strong>KEI – Kampitsch Engineering International GmbH</strong>
+          <span>Managing Director: Dr.-Ing. Markus Kampitsch</span>
+          <span>Böhmerwaldstr. 22, 85630 Grasbrunn, Germany</span>
+          <span>Phone: <a href="tel:+491786323693">+49 (0)178 6323693</a></span>
+          <span>Email: <a href="mailto:info@kei-gmbh.de">info@kei-gmbh.de</a></span>
+          <a class="linkedin-link" href="https://www.linkedin.com/in/dr-markus-kampitsch-78395813/" target="_blank" rel="noopener noreferrer">Markus Kampitsch on LinkedIn</a>
+        </address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Dr.-Ing. Markus Kampitsch – All rights reserved</p>
+    <p><a href="imprint.html">Imprint</a> <span aria-hidden="true">·</span> <a href="privacy-policy.html">Privacy</a></p>
+  </footer>
+
   <script>
     document.addEventListener('DOMContentLoaded', function () {
-      new Splide('#testimonial-carousel', {
-        type: 'loop',
-        autoplay: true,
-        interval: 6000,
-        arrows: false,
-        pagination: true,
-        pauseOnHover: true,
-      }).mount();
+      const video = document.querySelector('[data-hero-video]');
+      const toggle = document.querySelector('[data-hero-video-toggle]');
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+      if (!video || !toggle) return;
+
+      function updateToggle() {
+        toggle.textContent = video.paused ? 'Play video' : 'Pause video';
+        toggle.setAttribute('aria-label', video.paused ? 'Play background video' : 'Pause background video');
+      }
+
+      function applyMotionPreference() {
+        if (reducedMotion.matches) {
+          video.pause();
+        } else {
+          video.play().catch(function () {});
+        }
+        updateToggle();
+      }
+
+      toggle.addEventListener('click', function () {
+        if (video.paused) {
+          video.play().then(updateToggle).catch(function () {});
+        } else {
+          video.pause();
+          updateToggle();
+        }
+      });
+
+      video.addEventListener('play', updateToggle);
+      video.addEventListener('pause', updateToggle);
+      reducedMotion.addEventListener('change', applyMotionPreference);
+      applyMotionPreference();
     });
   </script>
 
-<div id="cookie-banner" style="
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  background: #222;
-  color: #fff;
-  padding: 1rem;
-  font-size: 0.9rem;
-  text-align: center;
-  z-index: 1000;">
-  Wir verwenden Google Analytics (mit IP-Anonymisierung), um das Nutzerverhalten auf dieser Website besser zu verstehen. Ihre Daten werden nur nach Ihrer Einwilligung anonym erfasst.
-  <button onclick="acceptAnalytics()" style="margin-left: 1rem; background: #4CAF50; color: white; border: none; padding: 0.4rem 0.8rem; cursor: pointer;">OK</button>
-  <button onclick="declineAnalytics()" style="margin-left: 0.5rem; background: #ccc; color: black; border: none; padding: 0.4rem 0.8rem; cursor: pointer;">Ablehnen</button>
-</div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      document.querySelectorAll('[data-brief-carousel]').forEach(function (carousel) {
+        const slides = Array.from(carousel.querySelectorAll('[data-brief-slide]'));
+        const previousButton = carousel.querySelector('[data-brief-prev]');
+        const nextButton = carousel.querySelector('[data-brief-next]');
+        const toggleButton = carousel.querySelector('[data-brief-toggle]');
+        const toggleIcon = carousel.querySelector('.brief-toggle-icon');
+        const toggleLabel = carousel.querySelector('[data-brief-toggle-label]');
+        const currentLabel = carousel.querySelector('[data-brief-current]');
+        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        let currentIndex = 0;
+        let autoAdvance = false;
+        let interactionPaused = false;
+        let timer = null;
 
-<script>
-  const banner = document.getElementById('cookie-banner');
-  const consent = localStorage.getItem('analytics_consent');
+        function render(nextIndex, direction) {
+          currentIndex = (nextIndex + slides.length) % slides.length;
+          carousel.dataset.direction = direction || 'next';
 
-  if (consent === 'accepted') {
-    loadAnalytics();
-    banner.style.display = 'none';
-  } else if (consent === 'declined') {
-    banner.style.display = 'none';
-  }
+          slides.forEach(function (slide, index) {
+            const active = index === currentIndex;
+            slide.classList.toggle('is-active', active);
+            slide.setAttribute('aria-hidden', active ? 'false' : 'true');
+          });
 
-  function acceptAnalytics() {
-    localStorage.setItem('analytics_consent', 'accepted');
-    banner.style.display = 'none';
-    loadAnalytics();
-  }
+          currentLabel.textContent = String(currentIndex + 1).padStart(2, '0');
+        }
 
-  function declineAnalytics() {
-    localStorage.setItem('analytics_consent', 'declined');
-    banner.style.display = 'none';
-  }
-</script>
+        function clearTimer() {
+          if (timer) {
+            window.clearInterval(timer);
+            timer = null;
+          }
+        }
 
+        function startTimer() {
+          clearTimer();
+          if (autoAdvance && !interactionPaused && !reducedMotion && !document.hidden) {
+            timer = window.setInterval(function () {
+              render(currentIndex + 1, 'next');
+            }, 18000);
+          }
+        }
 
+        function updateToggle() {
+          toggleButton.setAttribute('aria-pressed', autoAdvance ? 'true' : 'false');
+          toggleIcon.textContent = autoAdvance ? 'Ⅱ' : '▶';
+          toggleLabel.textContent = autoAdvance ? 'Pause auto-advance' : 'Play auto-advance';
+        }
 
+        function move(step) {
+          render(currentIndex + step, step > 0 ? 'next' : 'previous');
+          startTimer();
+        }
+
+        previousButton.addEventListener('click', function () { move(-1); });
+        nextButton.addEventListener('click', function () { move(1); });
+
+        toggleButton.addEventListener('click', function () {
+          if (reducedMotion) return;
+          autoAdvance = !autoAdvance;
+          updateToggle();
+          startTimer();
+        });
+
+        carousel.addEventListener('keydown', function (event) {
+          if (event.key === 'ArrowLeft') {
+            event.preventDefault();
+            move(-1);
+          } else if (event.key === 'ArrowRight') {
+            event.preventDefault();
+            move(1);
+          }
+        });
+
+        carousel.addEventListener('pointerenter', function () {
+          interactionPaused = true;
+          clearTimer();
+        });
+
+        carousel.addEventListener('pointerleave', function () {
+          interactionPaused = false;
+          startTimer();
+        });
+
+        carousel.addEventListener('focusin', function () {
+          interactionPaused = true;
+          clearTimer();
+        });
+
+        carousel.addEventListener('focusout', function (event) {
+          if (!carousel.contains(event.relatedTarget)) {
+            interactionPaused = false;
+            startTimer();
+          }
+        });
+
+        document.addEventListener('visibilitychange', startTimer);
+
+        render(0, 'next');
+        updateToggle();
+
+        if (reducedMotion) {
+          carousel.classList.add('reduced-motion');
+          toggleButton.disabled = true;
+          toggleButton.setAttribute('aria-disabled', 'true');
+          toggleIcon.textContent = '■';
+          toggleLabel.textContent = 'Auto-advance off';
+        }
+      });
+    });
+  </script>
+
+  <div id="cookie-banner" class="cookie-banner">
+    We use Google Analytics with IP anonymisation to better understand how this website is used. Anonymous data is collected only with your consent.
+    <button onclick="acceptAnalytics()">Accept</button>
+    <button class="cookie-decline" onclick="declineAnalytics()">Decline</button>
+  </div>
+
+  <script>
+    const banner = document.getElementById('cookie-banner');
+    const consent = localStorage.getItem('analytics_consent');
+
+    if (consent === 'accepted') {
+      loadAnalytics();
+      banner.style.display = 'none';
+    } else if (consent === 'declined') {
+      banner.style.display = 'none';
+    }
+
+    function acceptAnalytics() {
+      localStorage.setItem('analytics_consent', 'accepted');
+      banner.style.display = 'none';
+      loadAnalytics();
+    }
+
+    function declineAnalytics() {
+      localStorage.setItem('analytics_consent', 'declined');
+      banner.style.display = 'none';
+    }
+  </script>
 </body>
 </html>
-  
