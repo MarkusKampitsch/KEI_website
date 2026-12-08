@@ -1003,6 +1003,17 @@
   .home-en .cookie-banner button {
     margin-top: 8px;
   }
+
+  .home-de-localized .hero-container h1 {
+    font-size: clamp(2.3rem, 10vw, 3.25rem);
+    hyphens: auto;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  .home-de-localized .hero-video-toggle {
+    bottom: 20px;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
