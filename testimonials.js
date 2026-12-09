@@ -6,12 +6,9 @@
     const viewport = carousel.querySelector('[data-testimonial-viewport]');
     const originals = Array.from(carousel.querySelectorAll('[data-testimonial-slide]'));
     const dots = Array.from(carousel.querySelectorAll('[data-testimonial-dot]'));
-    const toggle = carousel.querySelector('[data-testimonial-toggle]');
-    const toggleIcon = carousel.querySelector('[data-testimonial-toggle-icon]');
-    const toggleLabel = carousel.querySelector('[data-testimonial-toggle-label]');
     const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-    if (!track || !viewport || originals.length < 2 || !toggle) return;
+    if (!track || !viewport || originals.length < 2) return;
 
     const firstClone = originals[0].cloneNode(true);
     const lastClone = originals[originals.length - 1].cloneNode(true);
@@ -30,7 +27,6 @@
     let isVisible = false;
     let pointerPaused = false;
     let focusPaused = false;
-    let userPaused = false;
     let transitionRunning = false;
     let resizeTimer = null;
 
@@ -61,23 +57,8 @@
       });
     }
 
-    function updateToggle() {
-      if (isReducedMotion()) {
-        carousel.classList.add('reduced-motion');
-        toggle.disabled = true;
-        toggle.setAttribute('aria-disabled', 'true');
-        toggle.setAttribute('aria-pressed', 'false');
-        toggleIcon.textContent = '■';
-        toggleLabel.textContent = carousel.dataset.reducedLabel;
-        return;
-      }
-
-      carousel.classList.remove('reduced-motion');
-      toggle.disabled = false;
-      toggle.removeAttribute('aria-disabled');
-      toggle.setAttribute('aria-pressed', userPaused ? 'false' : 'true');
-      toggleIcon.textContent = userPaused ? '▶' : 'Ⅱ';
-      toggleLabel.textContent = userPaused ? carousel.dataset.playLabel : carousel.dataset.pauseLabel;
+    function updateMotionMode() {
+      carousel.classList.toggle('reduced-motion', isReducedMotion());
     }
 
     function clearTimer() {
@@ -88,7 +69,7 @@
     }
 
     function canAdvance() {
-      return isVisible && !pointerPaused && !focusPaused && !userPaused &&
+      return isVisible && !pointerPaused && !focusPaused &&
         !isReducedMotion() && !document.hidden && !transitionRunning;
     }
 
@@ -144,13 +125,6 @@
       });
     });
 
-    toggle.addEventListener('click', function () {
-      if (isReducedMotion()) return;
-      userPaused = !userPaused;
-      updateToggle();
-      scheduleNext();
-    });
-
     carousel.addEventListener('pointerenter', function () {
       pointerPaused = true;
       clearTimer();
@@ -179,7 +153,7 @@
       transitionRunning = false;
       trackIndex = logicalIndex + 1;
       setTrackPosition(false);
-      updateToggle();
+      updateMotionMode();
       scheduleNext();
     });
 
@@ -196,7 +170,7 @@
 
     setTrackPosition(false);
     updateInterface();
-    updateToggle();
+    updateMotionMode();
     measureViewport();
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(measureViewport);
