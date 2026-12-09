@@ -1,0 +1,243 @@
+.pathways-page {
+  background: #f3f7f7;
+}
+
+.pathways-page .pathways-header {
+  position: relative;
+  background:
+    linear-gradient(120deg, rgba(0, 143, 132, .2), transparent 46%),
+    var(--navy-deep);
+  color: white;
+}
+
+.pathways-page .pathways-header-inner {
+  display: flex;
+  width: min(1160px, 100%);
+  min-height: 136px;
+  align-items: center;
+  margin: 0 auto;
+  padding: 28px clamp(24px, 6vw, 72px);
+}
+
+.pathways-page .pathways-home-link {
+  display: inline-flex;
+  align-items: center;
+}
+
+.pathways-page .pathways-logo {
+  display: block;
+  width: min(230px, 62vw);
+  filter: brightness(0) invert(1);
+}
+
+.pathways-page .pathways-header .language-switcher {
+  top: 28px;
+}
+
+.pathways-page .pathways-main {
+  overflow: hidden;
+}
+
+.pathways-page .pathways-hero {
+  padding-top: 72px;
+  padding-bottom: 76px;
+  background:
+    radial-gradient(circle at 90% 8%, rgba(128, 222, 212, .24), transparent 34%),
+    #f3f7f7;
+}
+
+.pathways-page .pathways-heading {
+  max-width: 930px;
+  margin-bottom: 34px;
+  text-align: left;
+}
+
+.pathways-page .pathways-heading .section-kicker {
+  margin-bottom: 12px;
+}
+
+.pathways-page .pathways-heading h1 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(2.6rem, 5.4vw, 5rem);
+  font-weight: 760;
+  letter-spacing: -.05em;
+  line-height: .98;
+}
+
+.pathways-page .pathways-figure {
+  margin: 0;
+  padding: clamp(14px, 2.4vw, 28px);
+  border: 1px solid var(--line);
+  background: white;
+  box-shadow: 0 22px 54px rgba(4, 44, 69, .1);
+}
+
+.pathways-page .pathways-figure picture,
+.pathways-page .pathways-figure img {
+  display: block;
+  width: 100%;
+}
+
+.pathways-page .pathways-figure img {
+  height: auto;
+}
+
+.pathways-page .pathways-figure figcaption {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.pathways-page .pathways-download {
+  color: var(--teal-dark);
+  font-size: .86rem;
+  font-weight: 750;
+}
+
+.pathways-page .pathways-questions {
+  background: white;
+}
+
+.pathways-page .pathways-section-heading {
+  max-width: 760px;
+  margin: 0 auto 38px;
+}
+
+.pathways-page .pathways-section-heading h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(2rem, 4vw, 3.35rem);
+  font-weight: 740;
+  letter-spacing: -.04em;
+  line-height: 1.06;
+}
+
+.pathways-page .pathways-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  text-align: left;
+}
+
+.pathways-page .pathway-card {
+  padding: 30px 28px 28px;
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--teal);
+  background: #f8fbfb;
+  box-shadow: 0 12px 30px rgba(22, 56, 70, .06);
+}
+
+.pathways-page .pathway-card h2 {
+  margin: 0 0 14px;
+  color: var(--navy);
+  font-size: 1.42rem;
+  line-height: 1.22;
+}
+
+.pathways-page .pathway-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.pathways-page .pathways-note {
+  max-width: 940px;
+  margin: 30px auto 0;
+  padding: 19px 22px;
+  border-left: 4px solid var(--teal);
+  background: var(--mist);
+  color: #3d5663;
+  font-size: .96rem;
+  line-height: 1.58;
+  text-align: left;
+}
+
+.pathways-page .pathways-cta {
+  padding-top: 68px;
+  padding-bottom: 72px;
+  background:
+    linear-gradient(120deg, rgba(0, 143, 132, .18), transparent 48%),
+    var(--navy-deep);
+  color: white;
+}
+
+.pathways-page .pathways-cta h2 {
+  margin: 0 0 15px;
+  color: white;
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-weight: 750;
+  letter-spacing: -.04em;
+}
+
+.pathways-page .pathways-cta p {
+  max-width: 690px;
+  margin: 0 auto 24px;
+  color: #d7e6ea;
+  font-size: 1.04rem;
+  line-height: 1.6;
+}
+
+.pathways-page .pathways-cta .cta-button {
+  margin: 0 auto;
+}
+
+@media (max-width: 900px) {
+  .pathways-page .pathways-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 720px) {
+  .pathways-page .pathways-header-inner {
+    min-height: 112px;
+    padding: 22px 18px;
+  }
+
+  .pathways-page .pathways-logo {
+    width: min(196px, 58vw);
+  }
+
+  .pathways-page .pathways-header .language-switcher {
+    top: 22px;
+    right: 18px;
+  }
+
+  .pathways-page .pathways-hero {
+    padding-top: 52px;
+    padding-bottom: 58px;
+  }
+
+  .pathways-page .pathways-heading {
+    margin-bottom: 25px;
+  }
+
+  .pathways-page .pathways-heading h1 {
+    font-size: clamp(2.25rem, 11vw, 3.2rem);
+    hyphens: auto;
+  }
+
+  .pathways-page .pathways-figure {
+    padding: 10px;
+  }
+
+  .pathways-page .pathways-figure figcaption {
+    justify-content: flex-start;
+    padding: 11px 4px 2px;
+  }
+
+  .pathways-page .pathways-download {
+    font-size: .82rem;
+  }
+
+  .pathways-page .pathway-card {
+    padding: 25px 22px 24px;
+  }
+
+  .pathways-page .pathways-note {
+    margin-top: 24px;
+  }
+}

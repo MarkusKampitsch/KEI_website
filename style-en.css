@@ -530,6 +530,33 @@
   text-transform: uppercase;
 }
 
+.home-en .service-topic-card {
+  margin-top: 20px;
+  padding: 17px 18px 16px;
+  border-left: 3px solid var(--teal);
+  background: var(--mist);
+}
+
+.home-en .service-topic-card h4 {
+  margin: 0 0 8px;
+  color: var(--navy);
+  font-size: 1rem;
+  line-height: 1.3;
+}
+
+.home-en .service-topic-card p {
+  margin: 0 0 12px;
+  color: #3d5663;
+  font-size: .88rem;
+  line-height: 1.48;
+}
+
+.home-en .service-topic-card a {
+  color: var(--teal-dark);
+  font-size: .88rem;
+  font-weight: 800;
+}
+
 .home-en .advisory-note {
   max-width: 940px;
   margin: 34px auto 0;

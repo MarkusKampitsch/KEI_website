@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 735" role="img" aria-labelledby="title description" xml:lang="de">
+<title id="title">Wasserstoff- und Kraftstoffpfade</title><desc id="description">Erneuerbarer Strom + Wasser. Elektrolyse. Grüner Wasserstoff. Industrielle Nutzung. Power-to-Liquid. Power-and-Biomass-to-Liquid. Prozesswärme. Reduktionsmittel. Aufbereitetes CO₂. Biogene Reststoffe. Vergasung und Gasreinigung. Aufbereitetes Synthesegas. Synthese und Aufbereitung. Ziel: nachhaltiger Flugkraftstoff (SAF). Einschlägige EU-Vorgaben für Kraftstoffe prüfen.</desc>
+<defs><marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#087758" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#225f8d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#405b6b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<rect x="0" y="0" width="1120" height="735" rx="22" fill="#f3f7f8" stroke="none"/>
+<text x="560.0" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700" fill="#142d3c" text-anchor="middle">Wasserstoff- und Kraftstoffpfade</text>
+<rect x="417.0" y="77" width="286" height="40" rx="9" fill="#fff" stroke="#c8d6dd"/>
+<text x="560.0" y="103" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#142d3c" text-anchor="middle">Erneuerbarer Strom + Wasser</text>
+<rect x="417.0" y="134" width="286" height="40" rx="9" fill="#fff" stroke="#c8d6dd"/>
+<text x="560.0" y="160" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="500" fill="#142d3c" text-anchor="middle">Elektrolyse</text>
+<rect x="417.0" y="191" width="286" height="40" rx="9" fill="#daf1e7" stroke="#87c8af"/>
+<text x="560.0" y="217" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#087758" text-anchor="middle">Grüner Wasserstoff</text>
+<path d="M560.0 118 V132" fill="none" stroke="#087758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M560.0 175 V189" fill="none" stroke="#087758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M560 231 V257 M202 257 H918" fill="none" stroke="#087758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M202 257 V285" fill="none" stroke="#087758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M560 257 V285" fill="none" stroke="#087758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)"/>
+<path d="M918 257 V285" fill="none" stroke="#087758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="33" y="287" width="338" height="343" rx="15" fill="#fff" stroke="#c8d6dd"/>
+<text x="202.0" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#142d3c" text-anchor="middle">Industrielle Nutzung</text>
+<rect x="57" y="345" width="290" height="31" rx="7" fill="#eef5f2" stroke="none"/>
+<text x="202.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Prozesswärme</text>
+<rect x="57" y="384" width="290" height="31" rx="7" fill="#eef5f2" stroke="none"/>
+<text x="202.0" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Reduktionsmittel</text>
+<rect x="391" y="287" width="338" height="343" rx="15" fill="#fff" stroke="#c8d6dd"/>
+<text x="560.0" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#142d3c" text-anchor="middle">PtL</text>
+<text x="560.0" y="348" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#405b6b" text-anchor="middle">Power-to-Liquid</text>
+<text x="413" y="467" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#087758" text-anchor="start">+ H₂</text>
+<path d="M415 480 L552.0 506" fill="none" stroke="#087758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="512.0" y="419" width="190.0" height="39" rx="8" fill="#e6f0f7" stroke="#b8d2e6"/>
+<text x="606.5" y="444" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#225f8d" text-anchor="middle">Aufbereitetes CO₂</text>
+<path d="M602.0 459 V486 L567.0 506" fill="none" stroke="#225f8d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#c)"/>
+<rect x="408" y="512" width="304" height="33" rx="7" fill="#f0f4f6" stroke="none"/>
+<text x="560.0" y="534" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Synthese und Aufbereitung</text>
+<path d="M560.0 547 V560" fill="none" stroke="#405b6b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#p)"/>
+<rect x="408" y="562" width="304" height="34" rx="7" fill="#e0eff0" stroke="none"/>
+<text x="560.0" y="584" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#142d3c" text-anchor="middle">Ziel: nachhaltiger Flugkraftstoff (SAF)</text>
+<rect x="749" y="287" width="338" height="343" rx="15" fill="#fff" stroke="#c8d6dd"/>
+<text x="918.0" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#142d3c" text-anchor="middle">PBtL</text>
+<text x="918.0" y="348" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#405b6b" text-anchor="middle">Power-and-Biomass-to-Liquid</text>
+<text x="771" y="467" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" fill="#087758" text-anchor="start">+ H₂</text>
+<path d="M773 480 L910.0 506" fill="none" stroke="#087758" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#h)"/>
+<rect x="832.0" y="364" width="230.0" height="29" rx="7" fill="#e6f0f7" stroke="#b8d2e6"/>
+<text x="947.5" y="383" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#225f8d" text-anchor="middle">Biogene Reststoffe</text>
+<path d="M956.0 393 v7" fill="none" stroke="#225f8d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#c)"/>
+<rect x="832.0" y="401" width="230.0" height="29" rx="7" fill="#e6f0f7" stroke="#b8d2e6"/>
+<text x="947.5" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#225f8d" text-anchor="middle">Vergasung und Gasreinigung</text>
+<path d="M956.0 430 v7" fill="none" stroke="#225f8d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#c)"/>
+<rect x="832.0" y="438" width="230.0" height="29" rx="7" fill="#e6f0f7" stroke="#b8d2e6"/>
+<text x="947.5" y="457" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#225f8d" text-anchor="middle">Aufbereitetes Synthesegas</text>
+<path d="M956.0 467 V488 L925.0 506" fill="none" stroke="#225f8d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#c)"/>
+<rect x="766" y="512" width="304" height="33" rx="7" fill="#f0f4f6" stroke="none"/>
+<text x="918.0" y="534" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Synthese und Aufbereitung</text>
+<path d="M918.0 547 V560" fill="none" stroke="#405b6b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#p)"/>
+<rect x="766" y="562" width="304" height="34" rx="7" fill="#e0eff0" stroke="none"/>
+<text x="918.0" y="584" font-family="DejaVu Sans, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#142d3c" text-anchor="middle">Ziel: nachhaltiger Flugkraftstoff (SAF)</text>
+<rect x="391" y="654" width="696" height="52" rx="9" fill="#dfe9ef" stroke="none"/>
+<text x="739.0" y="686" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" font-weight="700" fill="#142d3c" text-anchor="middle">PtX · Einschlägige EU-Vorgaben für Kraftstoffe prüfen</text>
+</svg>

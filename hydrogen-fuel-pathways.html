@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Hydrogen and fuel pathways for industrial applications and PtL and PBtL routes to sustainable aviation fuel.">
+  <title>Hydrogen and fuel pathways | KEI GmbH</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style-en.css">
+  <link rel="stylesheet" href="pathways.css">
+
+  <script>
+    function loadAnalytics() {
+      if (window.gaInitialized) return;
+      window.gaInitialized = true;
+
+      const gtagScript = document.createElement('script');
+      gtagScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-S6K5V46G2E';
+      gtagScript.async = true;
+      document.head.appendChild(gtagScript);
+
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){ dataLayer.push(arguments); }
+      window.gtag = gtag;
+
+      gtag('js', new Date());
+      gtag('config', 'G-S6K5V46G2E', {
+        'anonymize_ip': true
+      });
+    }
+  </script>
+</head>
+
+<body class="home-en pathways-page">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="pathways-header">
+    <div class="pathways-header-inner">
+      <a class="pathways-home-link" href="index-en.html" aria-label="Go to the English homepage">
+        <img src="bilder/logo_transparent.png" alt="KEI – Kampitsch Engineering International" class="pathways-logo">
+      </a>
+    </div>
+
+    <div class="language-switcher">
+      <a href="wasserstoff-kraftstoffpfade.html" aria-label="Switch to German">
+        <img src="bilder/flag-de.jpg" alt="German">
+      </a>
+    </div>
+  </header>
+
+  <nav class="primary-nav" aria-label="Primary navigation">
+    <a href="index-en.html#services">Services</a>
+    <a href="index-en.html#client-references">Client References</a>
+    <a href="index-en.html#about">About</a>
+    <a href="index-en.html#contact">Contact</a>
+  </nav>
+
+  <main id="main-content" class="pathways-main">
+    <section class="pathways-hero" aria-labelledby="page-title">
+      <div class="section-inner">
+        <div class="pathways-heading">
+          <p class="section-kicker">Project pathways at a glance</p>
+          <h1 id="page-title">Hydrogen and fuel pathways</h1>
+        </div>
+
+        <figure class="pathways-figure">
+          <picture>
+            <source media="(max-width: 720px)" srcset="bilder/KEI-H2-Pfade-EN-Mobil.svg" type="image/svg+xml">
+            <img src="bilder/KEI-H2-Pfade-EN.svg" alt="Flow diagram showing industrial green hydrogen use and PtL and PBtL pathways to sustainable aviation fuel using CO₂ or biomass residues.">
+          </picture>
+          <figcaption>
+            <a class="pathways-download" href="bilder/KEI-H2-Pfade-EN.svg" download="KEI-H2-Pfade-EN.svg">Download the desktop graphic as SVG</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="pathways-questions" aria-labelledby="questions-title">
+      <div class="section-inner">
+        <div class="pathways-section-heading">
+          <p class="section-kicker">Advisory questions</p>
+          <h2 id="questions-title">Where KEI assesses the pathways</h2>
+        </div>
+
+        <div class="pathways-grid">
+          <article class="pathway-card">
+            <h2>Industrial hydrogen use</h2>
+            <p>Where could green hydrogen provide process heat or serve as a reducing agent? KEI reviews the requirements of the application and compares technical options.</p>
+          </article>
+
+          <article class="pathway-card">
+            <h2>Power-to-Liquid (PtL)</h2>
+            <p>Which CO₂ source suits a PtL project for sustainable aviation fuel (SAF)? KEI assesses the carbon source, the availability of green hydrogen and the interfaces between process steps.</p>
+          </article>
+
+          <article class="pathway-card">
+            <h2>Power-and-Biomass-to-Liquid (PBtL)</h2>
+            <p>Which biomass residues could supply the carbon? KEI assesses how syngas conditioning, the addition of green hydrogen and fuel synthesis fit together.</p>
+          </article>
+        </div>
+
+        <aside class="pathways-note">
+          KEI takes applicable EU requirements for renewable fuels and sustainable aviation fuels into account when assessing these pathways.
+        </aside>
+      </div>
+    </section>
+
+    <section class="pathways-cta" aria-labelledby="cta-title">
+      <div class="section-inner">
+        <h2 id="cta-title">Discuss a project</h2>
+        <p>Discuss which technical assumptions, interfaces and evidence should be clarified first for your project pathway.</p>
+        <a class="cta-button" href="index-en.html#contact">Discuss a project</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Dr.-Ing. Markus Kampitsch – All rights reserved</p>
+    <p><a href="imprint.html">Imprint</a> <span aria-hidden="true">·</span> <a href="privacy-policy.html">Privacy</a></p>
+  </footer>
+
+  <div id="cookie-banner" class="cookie-banner">
+    We use Google Analytics with IP anonymisation to better understand how this website is used. Anonymous data is collected only with your consent.
+    <button onclick="acceptAnalytics()">Accept</button>
+    <button class="cookie-decline" onclick="declineAnalytics()">Decline</button>
+  </div>
+
+  <script>
+    const banner = document.getElementById('cookie-banner');
+    const consent = localStorage.getItem('analytics_consent');
+
+    if (consent === 'accepted') {
+      loadAnalytics();
+      banner.style.display = 'none';
+    } else if (consent === 'declined') {
+      banner.style.display = 'none';
+    }
+
+    function acceptAnalytics() {
+      localStorage.setItem('analytics_consent', 'accepted');
+      banner.style.display = 'none';
+      loadAnalytics();
+    }
+
+    function declineAnalytics() {
+      localStorage.setItem('analytics_consent', 'declined');
+      banner.style.display = 'none';
+    }
+  </script>
+</body>
+</html>
