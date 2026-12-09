@@ -250,18 +250,35 @@
           <h3>Erfahrung in ihren eigenen Worten</h3>
         </div>
 
-        <div class="testimonial-grid">
-          <article class="testimonial-card">
-            <p class="testimonial-service">Wasserstoffbetankung, Kundenansprache &amp; Strategie</p>
-            <blockquote>„Markus hat in verschiedenen Projektbereichen einen enormen Mehrwert geschaffen – von technischen Arbeitsergebnissen zur Wasserstoffbetankung bis hin zu Kundenansprache und Unternehmensstrategie. [...] Wir bei Verne können ihn uneingeschränkt empfehlen. Wir freuen uns darauf, bei weiteren Gelegenheiten mit ihm zusammenzuarbeiten.“</blockquote>
-            <p class="testimonial-attribution"><strong>David Jaramillo</strong><span>CTO, Verne</span></p>
-          </article>
+        <div class="testimonial-carousel" data-testimonial-carousel aria-label="Kundenstimmen" aria-roledescription="Karussell"
+             data-pause-label="Automatischen Wechsel pausieren" data-play-label="Automatischen Wechsel starten"
+             data-reduced-label="Automatischer Wechsel aus">
+          <div class="testimonial-viewport" data-testimonial-viewport>
+            <div class="testimonial-track" data-testimonial-track>
+              <article class="testimonial-card" data-testimonial-slide data-duration="24000" aria-label="Kundenstimme von Verne">
+                <p class="testimonial-service">Wasserstoffbetankung, Kundenansprache &amp; Strategie</p>
+                <blockquote>„Markus hat in verschiedenen Projektbereichen einen enormen Mehrwert geschaffen – von technischen Arbeitsergebnissen zur Wasserstoffbetankung bis hin zu Kundenansprache und Unternehmensstrategie. [...] Wir bei Verne können ihn uneingeschränkt empfehlen. Wir freuen uns darauf, bei weiteren Gelegenheiten mit ihm zusammenzuarbeiten.“</blockquote>
+                <p class="testimonial-attribution"><strong>David Jaramillo</strong><span>CTO, Verne</span></p>
+              </article>
 
-          <article class="testimonial-card">
-            <p class="testimonial-service">Identifikation strategischer Investoren &amp; Transaktionsbegleitung</p>
-            <blockquote>„Dr. Kampitsch identifizierte treffsicher einen strategischen Investor für unser Unternehmen und stellte den Kontakt vertraulich her. In der Folgezeit stand er aufgrund seiner hohen technischen Expertise und langjährigen Erfahrung jederzeit als kompetenter Sparringspartner zur Verfügung und trug wesentlich zum erfolgreichen Abschluss des Unternehmensverkaufs bei.“</blockquote>
-            <p class="testimonial-attribution"><strong>Joachim Rödiger</strong><span>Ehemaliger Geschäftsführer, STÖHR Armaturen</span></p>
-          </article>
+              <article class="testimonial-card" data-testimonial-slide data-duration="28000" aria-label="Kundenstimme von STÖHR Armaturen">
+                <p class="testimonial-service">Identifikation strategischer Investoren &amp; Transaktionsbegleitung</p>
+                <blockquote>„Dr. Kampitsch identifizierte treffsicher einen strategischen Investor für unser Unternehmen und stellte den Kontakt vertraulich her. In der Folgezeit stand er aufgrund seiner hohen technischen Expertise und langjährigen Erfahrung jederzeit als kompetenter Sparringspartner zur Verfügung und trug wesentlich zum erfolgreichen Abschluss des Unternehmensverkaufs bei.“</blockquote>
+                <p class="testimonial-attribution"><strong>Joachim Rödiger</strong><span>Ehemaliger Geschäftsführer, STÖHR Armaturen</span></p>
+              </article>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <div class="testimonial-dots" aria-label="Kundenstimme auswählen">
+              <button class="testimonial-dot is-active" type="button" data-testimonial-dot="0" aria-label="Kundenstimme von Verne anzeigen" aria-current="true"></button>
+              <button class="testimonial-dot" type="button" data-testimonial-dot="1" aria-label="Kundenstimme von STÖHR Armaturen anzeigen"></button>
+            </div>
+            <button class="testimonial-toggle" type="button" data-testimonial-toggle aria-pressed="true">
+              <span class="testimonial-toggle-icon" data-testimonial-toggle-icon aria-hidden="true">Ⅱ</span>
+              <span data-testimonial-toggle-label>Automatischen Wechsel pausieren</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -465,6 +482,8 @@
       });
     });
   </script>
+
+  <script src="testimonials.js" defer></script>
 
   <div id="cookie-banner" class="cookie-banner">
     Wir verwenden Google Analytics mit IP-Anonymisierung, um besser zu verstehen, wie diese Website genutzt wird. Anonyme Daten werden nur mit Ihrer Einwilligung erfasst.

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 735" role="img" aria-labelledby="title description" xml:lang="en">
-<title id="title">Hydrogen and fuel pathways</title><desc id="description">Renewable electricity + water. Electrolysis. Green hydrogen. Industrial use. Power-to-Liquid. Power-and-Biomass-to-Liquid. Process heat. Reducing agent. Conditioned CO₂. Biomass residues. Gasification and gas cleaning. Conditioned syngas. Synthesis and upgrading. Target: sustainable aviation fuel (SAF). Review applicable EU fuel requirements.</desc>
+<title id="title">Hydrogen and fuel pathways</title><desc id="description">Renewable electricity + water. Electrolysis. Green hydrogen. Industrial use. Power-to-Liquid. Power-and-Biomass-to-Liquid. Refining (hydrotreating). Ammonia and fertilisers. Methanol and basic chemicals. Steel (direct reduction). Industrial process heat. Conditioned CO₂. Biomass residues. Gasification and gas cleaning. Conditioned syngas. Synthesis and upgrading. Target: sustainable aviation fuel (SAF). Review applicable EU fuel requirements.</desc>
 <defs><marker id="h" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#087758" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#225f8d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#405b6b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
 <rect x="0" y="0" width="1120" height="735" rx="22" fill="#f3f7f8" stroke="none"/>
 <text x="560.0" y="52" font-family="DejaVu Sans, Arial, sans-serif" font-size="35" font-weight="700" fill="#142d3c" text-anchor="middle">Hydrogen and fuel pathways</text>
@@ -18,9 +18,15 @@
 <rect x="33" y="287" width="338" height="343" rx="15" fill="#fff" stroke="#c8d6dd"/>
 <text x="202.0" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#142d3c" text-anchor="middle">Industrial use</text>
 <rect x="57" y="345" width="290" height="31" rx="7" fill="#eef5f2" stroke="none"/>
-<text x="202.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Process heat</text>
+<text x="202.0" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Refining (hydrotreating)</text>
 <rect x="57" y="384" width="290" height="31" rx="7" fill="#eef5f2" stroke="none"/>
-<text x="202.0" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Reducing agent</text>
+<text x="202.0" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Ammonia and fertilisers</text>
+<rect x="57" y="423" width="290" height="31" rx="7" fill="#eef5f2" stroke="none"/>
+<text x="202.0" y="444" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Methanol and basic chemicals</text>
+<rect x="57" y="462" width="290" height="31" rx="7" fill="#eef5f2" stroke="none"/>
+<text x="202.0" y="483" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Steel (direct reduction)</text>
+<rect x="57" y="501" width="290" height="31" rx="7" fill="#eef5f2" stroke="none"/>
+<text x="202.0" y="522" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="600" fill="#142d3c" text-anchor="middle">Industrial process heat</text>
 <rect x="391" y="287" width="338" height="343" rx="15" fill="#fff" stroke="#c8d6dd"/>
 <text x="560.0" y="324" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="700" fill="#142d3c" text-anchor="middle">PtL</text>
 <text x="560.0" y="348" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="500" fill="#405b6b" text-anchor="middle">Power-to-Liquid</text>

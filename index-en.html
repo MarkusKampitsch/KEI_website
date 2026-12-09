@@ -250,18 +250,35 @@
           <h3>Experience described in their own words</h3>
         </div>
 
-        <div class="testimonial-grid">
-          <article class="testimonial-card">
-            <p class="testimonial-service">Hydrogen refueling, outreach &amp; strategy</p>
-            <blockquote>“Markus provided immense value across various project areas, from technical hydrogen refueling deliverables, to customer outreach and company strategy initiatives. [...] We at Verne cannot recommend him enough. We look forward to working with him on more occasions”</blockquote>
-            <p class="testimonial-attribution"><strong>David Jaramillo</strong><span>CTO, Verne</span></p>
-          </article>
+        <div class="testimonial-carousel" data-testimonial-carousel aria-label="Partner testimonials" aria-roledescription="carousel"
+             data-pause-label="Pause automatic rotation" data-play-label="Start automatic rotation"
+             data-reduced-label="Automatic rotation off">
+          <div class="testimonial-viewport" data-testimonial-viewport>
+            <div class="testimonial-track" data-testimonial-track>
+              <article class="testimonial-card" data-testimonial-slide data-duration="24000" aria-label="Verne testimonial">
+                <p class="testimonial-service">Hydrogen refueling, outreach &amp; strategy</p>
+                <blockquote>“Markus provided immense value across various project areas, from technical hydrogen refueling deliverables, to customer outreach and company strategy initiatives. [...] We at Verne cannot recommend him enough. We look forward to working with him on more occasions”</blockquote>
+                <p class="testimonial-attribution"><strong>David Jaramillo</strong><span>CTO, Verne</span></p>
+              </article>
 
-          <article class="testimonial-card">
-            <p class="testimonial-service">Strategic investor identification &amp; transaction support</p>
-            <blockquote>“Dr. Kampitsch unerringly identified our company for a strategic investor and initiated the contact confidentially. In the subsequent period, he was always available as a competent sparring partner due to his high level of technical expertise and many years of experience and contributed significantly to the successful completion of the company sale.”</blockquote>
-            <p class="testimonial-attribution"><strong>Joachim Rödiger</strong><span>Former Managing Director, STÖHR Armaturen</span></p>
-          </article>
+              <article class="testimonial-card" data-testimonial-slide data-duration="28000" aria-label="STÖHR Armaturen testimonial">
+                <p class="testimonial-service">Strategic investor identification &amp; transaction support</p>
+                <blockquote>“Dr. Kampitsch unerringly identified our company for a strategic investor and initiated the contact confidentially. In the subsequent period, he was always available as a competent sparring partner due to his high level of technical expertise and many years of experience and contributed significantly to the successful completion of the company sale.”</blockquote>
+                <p class="testimonial-attribution"><strong>Joachim Rödiger</strong><span>Former Managing Director, STÖHR Armaturen</span></p>
+              </article>
+            </div>
+          </div>
+
+          <div class="testimonial-controls">
+            <div class="testimonial-dots" aria-label="Select a testimonial">
+              <button class="testimonial-dot is-active" type="button" data-testimonial-dot="0" aria-label="Show Verne testimonial" aria-current="true"></button>
+              <button class="testimonial-dot" type="button" data-testimonial-dot="1" aria-label="Show STÖHR Armaturen testimonial"></button>
+            </div>
+            <button class="testimonial-toggle" type="button" data-testimonial-toggle aria-pressed="true">
+              <span class="testimonial-toggle-icon" data-testimonial-toggle-icon aria-hidden="true">Ⅱ</span>
+              <span data-testimonial-toggle-label>Pause automatic rotation</span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -465,6 +482,8 @@
       });
     });
   </script>
+
+  <script src="testimonials.js" defer></script>
 
   <div id="cookie-banner" class="cookie-banner">
     We use Google Analytics with IP anonymisation to better understand how this website is used. Anonymous data is collected only with your consent.
