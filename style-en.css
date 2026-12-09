@@ -370,6 +370,17 @@
   transition-delay: 0s;
 }
 
+.home-en .brief-topic {
+  margin: 0 0 10px;
+  color: var(--aqua);
+  font-size: .78rem;
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: .12em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
 .home-en .brief-slide blockquote {
   max-width: 910px;
   margin: 0;
@@ -379,6 +390,10 @@
   font-weight: 520;
   letter-spacing: -.018em;
   line-height: 1.42;
+}
+
+.home-de-localized .brief-carousel::before {
+  content: "PROJEKTFRAGE";
 }
 
 .home-en .brief-controls {
