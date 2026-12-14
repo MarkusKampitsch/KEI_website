@@ -94,6 +94,12 @@
     linear-gradient(180deg, rgba(2, 26, 40, .12), rgba(2, 26, 40, .32));
 }
 
+.home-en:not(.home-de-localized) .hero-container::before {
+  background:
+    linear-gradient(90deg, rgba(2, 24, 38, .82) 0%, rgba(2, 31, 48, .68) 42%, rgba(2, 31, 48, .25) 72%, rgba(2, 31, 48, .12) 100%),
+    linear-gradient(180deg, rgba(2, 26, 40, .08), rgba(2, 26, 40, .24));
+}
+
 .home-en .hero-grid {
   width: min(1180px, 100%);
   margin: 0 auto;
